@@ -91,7 +91,7 @@ export default function Trust() {
   const activeReview = reviews[currentIndex];
 
   return (
-    <section id="trust" className="py-24 px-6 relative overflow-hidden bg-black pt-32">
+    <section id="trust" className="pb-12 px-6 relative overflow-hidden bg-black pt-32">
       {/* Top Border */}
       <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-zinc-800 to-transparent"></div>
 

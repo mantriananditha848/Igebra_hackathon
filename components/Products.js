@@ -176,7 +176,7 @@ export default function Products() {
   const activeProduct = products[currentIndex];
 
   return (
-    <section id="products" className="py-24 px-6 relative bg-black">
+    <section id="products" className="pt-12 pb-24 px-6 relative bg-black">
       <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-zinc-800 to-transparent"></div>
       
       <div className="max-w-7xl mx-auto">

@@ -6,7 +6,7 @@ const blogs = [
   {
     title: "Teacher First: How AI Should Empower Educators, Not Replace Them",
     excerpt: "Teacher-first AI handles the mechanical 53% of an educator's workload—lesson planning, content creation, and administrative reporting—to return time for the irreplaceable human dimensions of teaching.",
-    image: "https://cdn.prod.website-files.com/66cae7289ee76fb750eb2679/6799014603e8fd3f5c0c9cb0_AIRS%20Teacher%20first%20banner.png",
+    image: "/teacher_first_blog_banner.png",
     link: "/blog/teacher-first",
     category: "Philosophy"
   },
@@ -28,17 +28,16 @@ const blogs = [
 
 export default function Blogs() {
   return (
-    <section id="blogs" className="py-24 px-6 bg-black relative">
+    <section id="blogs" className="pt-12 pb-12 px-6 bg-black relative">
        {/* Top Divider */}
        <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-zinc-800 to-transparent"></div>
 
-       <div className="max-w-7xl mx-auto">
-         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
-           <div className="max-w-2xl">
-             <h2 className="text-sm font-black tracking-[0.3em] uppercase text-rose-500 mb-4">Insights & Updates</h2>
-             <h3 className="text-4xl md:text-6xl font-black text-white tracking-tighter leading-none italic uppercase">
-               The <span className="text-transparent bg-clip-text bg-gradient-to-r from-rose-400 to-rose-600">AI Frontier</span>
-             </h3>
+       <div className="max-w-5xl mx-auto">
+         <div className="flex flex-col items-center justify-center text-center mb-16 gap-4">
+           <div className="max-w-3xl">
+             <h2 className="text-3xl md:text-4xl font-bold text-white tracking-tight">
+               Insights & Updates: The AI Frontier
+             </h2>
            </div>
            <a 
              href="https://www.aireadyschool.com/blog" 
@@ -53,11 +52,11 @@ export default function Blogs() {
            </a>
          </div>
 
-         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
+         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
            {blogs.map((blog, i) => (
              <article 
                key={i} 
-               className="group relative flex flex-col h-full bg-zinc-950 border border-zinc-900 rounded-[2.5rem] overflow-hidden hover:border-rose-500/50 transition-all duration-500 hover:shadow-[0_0_50px_rgba(244,63,94,0.1)]"
+               className="group relative flex flex-col h-full bg-zinc-950 border border-zinc-900 rounded-3xl overflow-hidden hover:border-rose-500/50 transition-all duration-500 hover:shadow-[0_0_50px_rgba(244,63,94,0.1)]"
              >
                 <div className="relative aspect-[16/10] overflow-hidden">
                    <img 
@@ -65,16 +64,16 @@ export default function Blogs() {
                      alt={blog.title}
                      className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
                    />
-                   <div className="absolute top-6 left-6 px-4 py-1.5 bg-black/60 backdrop-blur-md rounded-full border border-white/10">
-                      <span className="text-xs font-bold text-rose-500 uppercase tracking-widest">{blog.category}</span>
+                   <div className="absolute top-3 left-3 px-2 py-0.5 bg-black/60 backdrop-blur-md rounded-full border border-white/10">
+                      <span className="text-[9px] font-bold text-rose-500 uppercase tracking-widest">{blog.category}</span>
                    </div>
                 </div>
 
-                <div className="p-8 flex flex-col flex-1">
-                   <h4 className="text-2xl font-bold text-white mb-4 leading-tight group-hover:text-rose-400 transition-colors">
+                <div className="p-5 flex flex-col flex-1">
+                   <h4 className="text-lg font-bold text-white mb-2 leading-tight group-hover:text-rose-400 transition-colors">
                      {blog.title}
                    </h4>
-                   <p className="text-zinc-400 font-medium leading-relaxed mb-8 flex-1">
+                   <p className="text-zinc-400 text-xs font-medium leading-relaxed mb-5 flex-1">
                      {blog.excerpt}
                    </p>
                    

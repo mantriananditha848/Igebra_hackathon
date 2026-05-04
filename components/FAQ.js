@@ -29,15 +29,15 @@ export default function FAQ() {
   const [openIndex, setOpenIndex] = useState(0);
 
   return (
-    <section id="faq" className="py-24 px-6 bg-black relative">
+    <section id="faq" className="pt-12 pb-12 px-6 bg-black relative">
       {/* Top Divider */}
       <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-zinc-800 to-transparent"></div>
       
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-sm font-bold tracking-widest uppercase text-rose-500 mb-3">Support & Clarity</h2>
-          <h3 className="text-3xl md:text-5xl font-extrabold text-white tracking-tight underline decoration-rose-500/30 decoration-4 underline-offset-8">
-            Frequently Asked Questions
+          <h2 className="text-rose-500 font-bold mb-2">FAQs</h2>
+          <h3 className="text-3xl md:text-4xl font-bold text-white tracking-tight">
+            Got Questions? We've Got Answers.
           </h3>
         </div>
 
@@ -77,14 +77,11 @@ export default function FAQ() {
         </div>
 
         {/* Bottom CTA for untracked questions */}
-        <div className="mt-16 p-8 rounded-[2rem] bg-gradient-to-br from-rose-500/10 to-transparent border border-rose-500/20 text-center">
-          <h4 className="text-xl font-bold text-white mb-2">Still have questions?</h4>
-          <p className="text-zinc-400 mb-6 font-medium">Our team is ready to help you transform your school's future.</p>
-          <a href="#contact" className="inline-flex items-center px-6 py-3 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-bold transition-all shadow-lg hover:scale-105 active:scale-95">
-            Contact Support Team
-            <svg className="w-4 h-4 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-            </svg>
+        <div className="mt-16 p-8 rounded-2xl bg-zinc-900 border border-zinc-800 text-center">
+          <h4 className="text-xl font-bold text-white mb-2">Didn't find what you were looking for?</h4>
+          <p className="text-zinc-400 mb-6 text-sm">We're here to help. Just reach out to us and we'll get back to you shortly.</p>
+          <a href="/call" className="inline-flex items-center px-6 py-2 rounded-lg bg-zinc-100 hover:bg-white text-black font-bold transition-all">
+            Get in Touch
           </a>
         </div>
       </div>

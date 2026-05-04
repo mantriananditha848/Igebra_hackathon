@@ -4,7 +4,7 @@ import Link from "next/link";
 
 export default function Pricing() {
   return (
-    <section id="pricing" className="py-24 px-6 relative bg-black">
+    <section id="pricing" className="pt-12 pb-24 px-6 relative bg-black">
       {/* Top Border */}
       <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-zinc-800 to-transparent"></div>
       
@@ -14,10 +14,10 @@ export default function Pricing() {
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="mb-20 flex flex-col items-center text-center">
           <div className="text-sm font-bold tracking-widest uppercase text-rose-500 mb-2">Transparent Pricing</div>
-          <h2 className="text-4xl md:text-5xl font-extrabold tracking-tight text-white mb-6">
+          <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight text-white mb-6">
             Scale AI Across Your District
           </h2>
-          <p className="max-w-2xl text-lg text-zinc-400 font-medium">
+          <p className="max-w-2xl text-base text-zinc-400 font-medium">
             Straightforward pricing that grows with your school's needs. No hidden fees. Complete support and implementation included.
           </p>
         </div>
